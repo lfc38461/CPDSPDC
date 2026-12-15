@@ -1,0 +1,47 @@
+Information of Routes: 
+Route1: 0 9 10 0 
+Route2: 0 21 22 0 
+Route3: 0 35 36 0 
+Route4: 0 45 46 0 
+Route5: 0 63 64 76 75 0 
+Route6: 0 37 38 44 43 0 
+Route7: 0 11 12 33 34 0 
+Route8: 0 13 14 18 17 0 
+Route9: 0 73 74 6 5 0 
+Route10: 0 60 59 71 72 0 
+Route11: 0 70 69 65 66 0 
+Route12: 0 24 23 51 52 0 
+Route13: 0 1 2 57 58 0 
+Route14: 0 49 50 62 61 0 
+Route15: 0 47 48 32 31 0 
+Route16: 0 79 80 15 16 0 
+Route17: 0 78 77 19 20 0 
+Route18: 0 27 28 40 39 0 
+Route19: 0 68 67 7 8 0 
+Route20: 0 41 42 26 25 0 
+Route21: 0 53 54 30 29 0 
+Route22: 0 3 4 55 56 0 
+Idle_first: 
+Drone1:  Route1   Route2   |    Route3   Cost = 6370.7373951634445
+Drone2:  Route4   Route5   |    Route6   Cost = 8223.1202247676
+Drone3:  Route7   |    Route8   Cost = 8054.773001697635
+Drone4:  Route9   Route10   |    Route11   Cost = 6706.739739055769
+Drone5:  Route12   Route13   Route14   |    Route15   Cost = 6823.531391088019
+Drone6:  Route16   Route17   Route18   |    Route19   Cost = 9804.960384035516
+Drone7:  Route20   |    Route21   Cost = 7846.973257411877
+Drone8:  Route22   Cost = 3166.12382072539
+Drone9:  Cost = 0.0
+Drone10:  Cost = 0.0
+
+Full_load: 
+Drone1:  Route1   Route2   |    Route19   |    Cost = 8331.626121668629
+Drone2:  Route3   Route4   |    Route20   |    Cost = 7666.853343492775
+Drone3:  Route5   |    Route21   |    Cost = 6925.466254759591
+Drone4:  Route6   |    Route22   |    Cost = 6387.345102351852
+Drone5:  Route7   |    Cost = 3814.73106933402
+Drone6:  Route8   |    Cost = 4240.041932363614
+Drone7:  Route9   Route10   |    Cost = 4622.560271342506
+Drone8:  Route11   Route12   |    Cost = 4120.190974669205
+Drone9:  Route13   Route14   Route15   |    Cost = 4787.519884132076
+Drone10:  Route16   Route17   Route18   |    Cost = 6100.624259830982
+Total Cost = 56996.95921394525

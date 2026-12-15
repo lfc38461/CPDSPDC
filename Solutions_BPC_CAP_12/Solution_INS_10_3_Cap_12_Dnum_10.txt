@@ -1,0 +1,30 @@
+Information of Routes: 
+Route1: 0 7 8 18 17 0 
+Route2: 0 11 12 2 1 0 
+Route3: 0 14 13 15 16 0 
+Route4: 0 6 5 9 10 0 
+Route5: 0 19 20 3 4 0 
+Idle_first: 
+Drone1:  Route1   |    Route2   Cost = 6729.490102264663
+Drone2:  Route3   Route4   Route5   Cost = 5882.873432238217
+Drone3:  Cost = 0.0
+Drone4:  Cost = 0.0
+Drone5:  Cost = 0.0
+Drone6:  Cost = 0.0
+Drone7:  Cost = 0.0
+Drone8:  Cost = 0.0
+Drone9:  Cost = 0.0
+Drone10:  Cost = 0.0
+
+Full_load: 
+Drone1:  Route1   |    Cost = 4517.6750890729545
+Drone2:  Route2   Route3   Route4   |    Cost = 5408.8781602309755
+Drone3:  Route5   |    Cost = 2685.8102851989497
+Drone4:  Cost = 0.0
+Drone5:  Cost = 0.0
+Drone6:  Cost = 0.0
+Drone7:  Cost = 0.0
+Drone8:  Cost = 0.0
+Drone9:  Cost = 0.0
+Drone10:  Cost = 0.0
+Total Cost = 12612.36353450288
