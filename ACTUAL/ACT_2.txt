@@ -1,0 +1,12 @@
+DroneNumber
+5
+DepotNode
+149	162
+Arcs	5
+Nodes	11
+ARCIDX	StartX	StartY	EndX	EndY
+1	149	162	55	565
+2	160	169	66	568
+3	168	177	77	569
+4	176	185	87	573
+5	185	196	96	573

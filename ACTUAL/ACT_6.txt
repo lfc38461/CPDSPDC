@@ -1,0 +1,11 @@
+DroneNumber
+5
+DepotNode
+794	42
+Arcs	4
+Nodes	9
+ARCIDX	StartX	StartY	EndX	EndY
+1	794	42	626	165
+2	778	57	603	163
+3	763	64	591	153
+4	750	75	581	141

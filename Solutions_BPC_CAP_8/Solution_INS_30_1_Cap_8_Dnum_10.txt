@@ -1,0 +1,53 @@
+Information of Routes: 
+Route1: 0 1 2 0 
+Route2: 0 3 4 0 
+Route3: 0 5 6 0 
+Route4: 0 7 8 0 
+Route5: 0 9 10 0 
+Route6: 0 11 12 0 
+Route7: 0 13 14 0 
+Route8: 0 15 16 0 
+Route9: 0 17 18 0 
+Route10: 0 19 20 0 
+Route11: 0 21 22 0 
+Route12: 0 23 24 0 
+Route13: 0 25 26 0 
+Route14: 0 27 28 0 
+Route15: 0 29 30 0 
+Route16: 0 31 32 0 
+Route17: 0 33 34 0 
+Route18: 0 35 36 0 
+Route19: 0 37 38 0 
+Route20: 0 39 40 0 
+Route21: 0 41 42 0 
+Route22: 0 43 44 0 
+Route23: 0 51 52 0 
+Route24: 0 53 54 0 
+Route25: 0 59 60 0 
+Route26: 0 58 57 55 56 0 
+Route27: 0 48 47 49 50 0 
+Route28: 0 46 45 0 
+Idle_first: 
+Drone1:  Route1   Route2   Route3   |    Route4   Cost = 7510.606801759468
+Drone2:  Route5   |    Route6   Cost = 7336.498649339537
+Drone3:  Route7   Route8   |    Route9   Cost = 7109.880916370131
+Drone4:  Route10   |    Route11   Cost = 6467.155091924239
+Drone5:  Route12   Route13   Route14   |    Route15   Cost = 9516.042261832237
+Drone6:  Route16   Route17   |    Route18   Cost = 7150.643348665485
+Drone7:  Route19   |    Route20   Cost = 6451.763518141646
+Drone8:  Route21   Route22   |    Route23   Cost = 8583.98398979164
+Drone9:  Route24   Route25   |    Route26   Cost = 7441.965320351779
+Drone10:  Route27   Route28   Cost = 5695.871558873843
+
+Full_load: 
+Drone1:  Route1   Route2   Route3   |    Route19   |    Cost = 9171.10419166894
+Drone2:  Route4   Route5   |    Route20   Route21   |    Cost = 9409.795826831378
+Drone3:  Route6   |    Route22   |    Cost = 8258.428820162804
+Drone4:  Route7   Route8   |    Route23   Route24   |    Cost = 10130.073375351374
+Drone5:  Route9   |    Route25   Route26   Route27   |    Cost = 9011.449679296555
+Drone6:  Route10   |    Route28   |    Cost = 7581.17416240287
+Drone7:  Route11   Route12   Route13   |    Cost = 6031.777972433235
+Drone8:  Route14   |    Cost = 3246.464100788894
+Drone9:  Route15   Route16   |    Cost = 5540.081393137256
+Drone10:  Route17   Route18   |    Cost = 4884.0619349767
+Total Cost = 73264.41145705001
